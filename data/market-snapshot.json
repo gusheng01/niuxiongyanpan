@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T17:55:27.767+08:00",
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T17:34:32.585+08:00",
   "source": "auto",
   "marketScore": 55,
   "positionRange": [
@@ -18,40 +18,40 @@
   "indices": {
     "sh000001": {
       "name": "上证指数",
-      "price": 3632.59,
-      "changePct": 0.1,
-      "time": "20261214161427"
+      "price": 3627.56,
+      "changePct": -0.14,
+      "time": "20261215161427"
     },
     "sh000300": {
       "name": "沪深300",
-      "price": 3998.25,
-      "changePct": 0.21,
-      "time": "20261214161409"
+      "price": 3991.33,
+      "changePct": -0.17,
+      "time": "20261215161409"
     },
     "sh000905": {
       "name": "中证500",
-      "price": 6522.5,
-      "changePct": 0.55,
-      "time": "20261214161409"
+      "price": 6556.75,
+      "changePct": 0.53,
+      "time": "20261215161409"
     },
     "sz399006": {
       "name": "创业板指",
-      "price": 2322.64,
-      "changePct": 0.25,
-      "time": "20261214161451"
+      "price": 2329.16,
+      "changePct": 0.28,
+      "time": "20261215161427"
     },
     "sh000688": {
       "name": "科创50",
-      "price": 1333.12,
-      "changePct": -1.1,
-      "time": "20261214161409"
+      "price": 1343.8,
+      "changePct": 0.8,
+      "time": "20261215161409"
     }
   },
   "signals": {
-    "turnover": "7144.34万亿",
+    "turnover": "6495.06万亿",
     "brokenNet": null,
     "marginBalance": "0.00万亿",
-    "marginDate": "2026-12-11",
+    "marginDate": "2026-12-14",
     "hs300PeMedian": null,
     "scoreTake": 55
   }
